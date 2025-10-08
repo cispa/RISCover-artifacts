@@ -1,0 +1,29 @@
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.2in]{geometry} % Reduced margins
+\pagestyle{empty}         % Remove page numbers
+
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{adjustbox}
+\newcommand{\awprimitive}{GhostWrite}
+
+\usepackage{pifont}
+\definecolor{DarkGreen}{RGB}{1,50,32}
+\newcommand{\xmark}{\leavevmode{\color{red}\ding{55}}}%
+\newcommand{\cmark}{\leavevmode{\color{DarkGreen}\ding{51}}}%
+\newcommand{\tmark}{\leavevmode{\color{orange!90!red}\large $\mathbf{\thicksim}$}}%
+
+\begin{document}
+
+\newcommand{\partialcmark}{\tmark}
+\newcommand{\crosstype}{\cmark}
+\newcommand{\crosscore}{\tmark}
+\begin{table}[b]
+  \centering
+  \input{table.tex}
+\end{table}
+
+\end{document}

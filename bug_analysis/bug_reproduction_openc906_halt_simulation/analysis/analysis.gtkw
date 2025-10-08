@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*] Thu Feb 22 12:15:22 2024
+[*]
+[dumpfile] "/data/Projects/lab/analysis/test.vcd"
+[dumpfile_mtime] "Thu Feb 22 12:14:38 2024"
+[dumpfile_size] 33654574
+[savefile] "/data/Projects/lab/analysis/analysis.gtkw"
+[timestart] 10414900
+[size] 1920 1009
+[pos] -1 -1
+*-17.522224 11410600 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 211
+[signals_width] 222
+[sst_expanded] 1
+[sst_vpaned_height] 285
+@23
+tb.x_soc.x_cpu_sub_system_axi.x_c906_wrapper.x_cpu_top.x_aq_top_0.x_aq_core.x_aq_ifu_top.x_aq_ifu_pred.pred_cur_pc[39:0]
+@22
+tb.value1[63:0]
+tb.x_soc.x_cpu_sub_system_axi.x_c906_wrapper.x_cpu_top.x_aq_top_0.x_aq_core.iu_cp0_ex1_cur_pc[39:0]
+tb.x_soc.x_cpu_sub_system_axi.x_c906_wrapper.x_cpu_top.x_aq_top_0.x_aq_core.idu_cp0_ex1_opcode[31:0]
+[pattern_trace] 1
+[pattern_trace] 0

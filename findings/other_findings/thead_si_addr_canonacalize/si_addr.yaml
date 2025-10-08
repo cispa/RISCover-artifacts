@@ -1,0 +1,54 @@
+# si_addr differs
+# 
+# base: C906 (lab50)
+# signum:                  SIGSEGV
+# si_addr:      0xffffffffffffffff
+# si_pc:                 0xe100178
+# si_code:                     0x1
+# fcsr:       0x0000000000000020 -> 0x0000000080400000
+# --------------------------------------------------
+# other: U54 (lab48)
+# signum:                  SIGSEGV
+# si_addr:            0x7fffffffff
+# si_pc:                 0xe100178
+# si_code:                     0x1
+# fcsr:       0x0000000000000020 -> 0x0000000080400000
+
+instr_seq:
+- 0x1bb3027
+dis: fsd fs11, 0(s6)
+dis_opcodes:
+- fsd
+regs:
+  gp:
+    # result: thead expands only bit 39, sifive any bit, as long as 38 is not set
+    # TODO: this is weird
+    # maybe reason about this some other time
+
+    s6:     0x7fffffffffffffff
+    # thead:  0xffffffffffffffff
+    # sifive:       0x7fffffffff
+
+    # s6:     0xffffffbfffffffff
+    # thead:  0xffffffbfffffffff
+    # sifive: 0xffffffbfffffffff
+
+    # s6:     0xffffff3fffffffff
+    # thead:        0x3fffffffff
+    # sifive: 0xffffffbfffffffff
+
+    # s6:     0xffffff7fffffffff
+    # thead:        0x7fffffffff
+    # sifive:       0x7fffffffff
+
+    # s6:     0x0000008000000001
+    # thead:  0xffffff8000000001
+    # sifive: 0xffffff8000000001
+
+    # s6:     0x0000010000000001
+    # thead:  0x1
+    # sifive: 0xffffff8000000001
+
+    # s6:     0x8000000000000000
+    # thead:  0x0
+    # sifive: 0xffffff8000000000

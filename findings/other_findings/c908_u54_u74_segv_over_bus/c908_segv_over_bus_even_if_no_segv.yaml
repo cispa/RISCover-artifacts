@@ -1,0 +1,27 @@
+# signum differs
+# si_addr differs
+# 
+# base: U54 (lab48)
+# signum:                   SIGBUS
+# si_addr:               0xe100178
+# si_pc:                 0xe100178
+# si_code:                     0x1
+#   fcsr:       0x0000000000000060 -> 0x0000000000003000
+# 
+# --------------------------------------------------
+# other: C908 (lab52)
+# signum:                  SIGSEGV
+# si_addr:                  0xffff
+# si_pc:                 0xe100178
+# si_code:                     0x1
+#   fcsr:       0x0000000000000060 -> 0x0000000000003000
+# 
+
+instr_seq:
+- 0x84b2af2f
+dis: amomin.w.aq t5, a1, (t0)
+dis_opcodes:
+- amomin_w
+regs:
+  gp:
+    t0: 0x3000000001

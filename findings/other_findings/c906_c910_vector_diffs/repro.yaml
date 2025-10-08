@@ -1,0 +1,6 @@
+# should be sigill but is segv on C906
+# c910 sigills
+instr_seq:
+- 0x10b00087
+flags:
+- "-DVECTOR"

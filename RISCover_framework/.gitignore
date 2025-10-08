@@ -1,0 +1,16 @@
+result
+results
+results*
+result.tmp*
+out
+__pycache__
+.direnv
+.curarch
+diffuzz-client
+undoc-enum
+print-fuzing-value-map
+repro
+input-generator
+
+reproducer-*
+!reproducer-*.yaml

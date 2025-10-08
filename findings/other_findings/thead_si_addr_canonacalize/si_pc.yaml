@@ -1,0 +1,93 @@
+# si_addr differs
+# si_pc differs
+#
+# base: C906 (lab50)
+# signum:                  SIGSEGV
+# si_addr:                     0x0
+# si_pc:                       0x0
+# si_code:                     0x1
+#     ra:       0x00000000000000ff -> 0x000000000e10017a
+#   fcsr:       0x0000000000000020 -> 0x0000000000000000
+# --------------------------------------------------
+# other: U54 (lab48)
+# signum:                  SIGSEGV
+# si_addr:      0xffffff8000000000
+# si_pc:        0xffffff8000000000
+# si_code:                     0x1
+#     ra:       0x00000000000000ff -> 0x000000000e10017a
+#   fcsr:       0x0000000000000020 -> 0x0000000000000000
+
+instr_seq:
+- 0x19782
+dis: 'c.jalr a5
+
+  c.nop '
+dis_opcodes:
+- c.add
+regs:
+  gp:
+    ra: 0xff
+    sp: 0xffffffff
+    gp: 0xffffffff
+    tp: 0x2a
+    t0: 0x8000000000000000
+    t1: 0xffff
+    t2: 0xffffffff80000000
+    s0: 0x539
+    s1: 0x2a
+    a0: 0x2
+    a1: 0x2
+    a2: 0xffff
+    a3: 0xffffffffffffff80
+    a4: 0x3000003000
+    a5: 0x8000000000000000
+    a6: 0x0
+    a7: 0xffff
+    s2: 0x7fffffffffffffff
+    s3: 0xffffffffffff8000
+    s4: 0xffff
+    s5: 0x539
+    s6: 0xffffffff
+    s7: 0x7fff
+    s8: 0xffff
+    s9: 0x1
+    s10: 0x2
+    s11: 0xffffffff80000000
+    t3: 0xffff
+    t4: 0x7fff
+    t5: 0x3000003000
+    t6: 0x3000003000
+  fp:
+    ft0: 0xffefffffffffffff
+    ft1: 0x3000003000
+    ft2: 0x1
+    ft3: 0x8000000000000000
+    ft4: 0x3f800000
+    ft5: 0x8010000000000000
+    ft6: 0x44a72000
+    ft7: 0x800000
+    fs0: 0x8008000000000000
+    fs1: 0x7ff0000000000000
+    fa0: 0x4094e40000000000
+    fa1: 0x10000000000000
+    fa2: 0x4094e40000000000
+    fa3: 0x40000000
+    fa4: 0x7fefffffffffffff
+    fa5: 0x8010000000000000
+    fa6: 0x3ff0000000000000
+    fa7: 0x7f7fffff
+    fs2: 0x3000003000
+    fs3: 0x1
+    fs4: 0xfff0000000000000
+    fs5: 0x40000000
+    fs6: 0x8008000000000000
+    fs7: 0x44a72000
+    fs8: 0x0
+    fs9: 0x40000000
+    fs10: 0x44a72000
+    fs11: 0x8010000000000000
+    ft8: 0x80400000
+    ft9: 0x8000000000000000
+    ft10: 0x7ff0000000000000
+    ft11: 0x400000
+  fcsr: 0x20

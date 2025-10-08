@@ -1,0 +1,29 @@
+# signum differs
+# si_addr differs
+# 
+# base: U54 (lab48)
+# signum:                   SIGBUS
+# si_addr:               0xe100178
+# si_pc:                 0xe100178
+# si_code:                     0x1
+#   fcsr:       0x0000000000000080 -> 0x0000000000000000
+# 
+# --------------------------------------------------
+# other: C906 (lab50)
+# signum:                  SIGSEGV
+# si_addr:                  0x801f
+# si_pc:                 0xe100178
+# si_code:                     0x1
+#   fcsr:       0x0000000000000080 -> 0x0000000000000000
+# 
+
+instr_seq:
+- 0x1d02a
+dis: 'c.swsp a0, 0x20(sp)
+
+  c.nop '
+dis_opcodes:
+- c.swsp
+regs:
+  gp:
+    sp: 0x7fff

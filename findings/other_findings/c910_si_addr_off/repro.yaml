@@ -1,0 +1,27 @@
+# si_addr differs
+# 
+# base: C906 (lab50)
+# signum:                  SIGSEGV
+# si_addr:                  0xffff
+# si_pc:                 0xe100178
+# si_code:                     0x1
+#   fcsr:       0x00000000000000c0 -> 0x0000000000000000
+# --------------------------------------------------
+# other: C910 (lp4a)
+# signum:                  SIGSEGV
+# si_addr:                 0x10000
+# si_pc:                 0xe100178
+# si_code:                     0x1
+#   fcsr:       0x00000000000000c0 -> 0x0000000000000000
+
+instr_seq:
+- 0x5ba03
+dis: ld s4, 0(a1)
+dis_opcodes:
+- ld
+regs:
+  gp:
+    # a1: 0xffff
+    # a1: 15
+    a1: 9
+    # a1: 8

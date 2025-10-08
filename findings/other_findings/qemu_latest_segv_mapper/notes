@@ -1,0 +1,6 @@
+./start_clients.sh --stay-attached --instances 1 lab42 lab50 lab48 lab32 lab52 lp4a qemu-latest qemu-v8 qemu-v7 qemu-v6 qemu-v5 -- server-difffuzz/difffuzz.py --filter-thead --seq-len 5 --seed 1 --add-extensions custom/rv_thead --skip-to 62124143 --step 1
+
+62124143 is needed, otherwise no crash
+62125821 is the crashing instruction
+executing both repros after another doesn't work, so probably some repro in between is needed
+qemu-riscv64: QEMU internal SIGSEGV {code=MAPERR, addr=0x555655890d40}                                                                                      │

@@ -1,0 +1,113 @@
+th.srb 31..27=0 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.srd 31..27=12 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.lurbu 31..27=18 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lrd 31..27=12 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.sbib 31..27=1 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.lrhu 31..27=20 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lwuia 31..27=27 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.lurw 31..27=10 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lrbu 31..27=16 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lrb 31..27=0 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.sdib 31..27=13 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.ldia 31..27=15 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.lurwu 31..27=26 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lhuia 31..27=23 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.lwib 31..27=9 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.swib 31..27=9 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.lrwu 31..27=24 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lhib 31..27=5 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.surd 31..27=14 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.lhia 31..27=7 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.surb 31..27=2 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.srw 31..27=8 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.lurhu 31..27=22 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lwia 31..27=11 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.shia 31..27=7 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.sdia 31..27=15 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.sbia 31..27=3 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.surw 31..27=10 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.lurh 31..27=6 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.swia 31..27=11 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.lbia 31..27=3 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.surh 31..27=6 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.shib 31..27=5 imm2_thead imm5 rs1 14..12=5 rd 6..0=11
+th.lrw 31..27=8 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lwuib 31..27=25 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.lbib 31..27=1 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.srh 31..27=4 imm2_thead rs2 rs1 14..12=5 rd 6..0=11
+th.lurb 31..27=2 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lhuib 31..27=21 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.ldib 31..27=13 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.lurd 31..27=14 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lbuib 31..27=17 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.lrh 31..27=4 imm2_thead rs2 rs1 14..12=4 rd 6..0=11
+th.lbuia 31..27=19 imm2_thead imm5 rs1 14..12=4 rd 6..0=11
+th.sync 31..25=0 24..20=24 19..15=0 14..12=0 11..7=0 6..0=11
+th.sync.i 31..25=0 24..20=26 19..15=0 14..12=0 11..7=0 6..0=11
+th.sync.s 31..25=0 24..20=25 19..15=0 14..12=0 11..7=0 6..0=11
+th.sfence.vmas 31..25=2 rs2 rs1 14..12=0 11..7=0 6..0=11
+th.sync.is 31..25=0 24..20=27 19..15=0 14..12=0 11..7=0 6..0=11
+th.l2cache.ciall 31..25=0 24..20=23 19..15=0 14..12=0 11..7=0 6..0=11
+th.icache.iall 31..25=0 24..20=16 19..15=0 14..12=0 11..7=0 6..0=11
+th.icache.ialls 31..25=0 24..20=17 19..15=0 14..12=0 11..7=0 6..0=11
+th.dcache.cpa 31..25=1 24..20=9 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.cisw 31..25=1 24..20=3 rs1 14..12=0 11..7=0 6..0=11
+th.l2cache.call 31..25=0 24..20=21 19..15=0 14..12=0 11..7=0 6..0=11
+th.icache.ipa 31..25=1 24..20=24 rs1 14..12=0 11..7=0 6..0=11
+th.icache.iva 31..25=1 24..20=16 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.cva 31..25=1 24..20=5 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.iall 31..25=0 24..20=2 19..15=0 14..12=0 11..7=0 6..0=11
+th.dcache.civa 31..25=1 24..20=7 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.ipa 31..25=1 24..20=10 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.csw 31..25=1 24..20=1 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.ciall 31..25=0 24..20=3 19..15=0 14..12=0 11..7=0 6..0=11
+th.dcache.cipa 31..25=1 24..20=11 rs1 14..12=0 11..7=0 6..0=11
+th.l2cache.iall 31..25=0 24..20=22 19..15=0 14..12=0 11..7=0 6..0=11
+th.dcache.cval1 31..25=1 24..20=4 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.cpal1 31..25=1 24..20=8 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.iva 31..25=1 24..20=6 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.isw 31..25=1 24..20=2 rs1 14..12=0 11..7=0 6..0=11
+th.dcache.call 31..25=0 24..20=1 19..15=0 14..12=0 11..7=0 6..0=11
+th.srri 31..26=4 imm6 rs1 14..12=1 rd 6..0=11
+th.srriw 31..25=10 imm5 rs1 14..12=1 rd 6..0=11
+th.rev 31..27=16 26..25=1 24..20=0 rs1 14..12=1 rd 6..0=11
+th.tstnbz 31..27=16 26..25=0 24..20=0 rs1 14..12=1 rd 6..0=11
+th.ext imm1_2_thead imm2_2_thead rs1 14..12=2 rd 6..0=11
+th.ff0 31..27=16 26..25=2 24..20=0 rs1 14..12=1 rd 6..0=11
+th.extu imm1_2_thead imm2_2_thead rs1 14..12=3 rd 6..0=11
+th.revw 31..27=18 26..25=0 24..20=0 rs1 14..12=1 rd 6..0=11
+th.ff1 31..27=16 26..25=3 24..20=0 rs1 14..12=1 rd 6..0=11
+th.mveqz 31..27=8 26..25=0 rs2 rs1 14..12=1 rd 6..0=11
+th.mvnez 31..27=8 26..25=1 rs2 rs1 14..12=1 rd 6..0=11
+th.ipush 31..25=0 24..20=4 19..15=0 14..12=0 11..7=0 6..0=11
+th.ipop 31..25=0 24..20=5 19..15=0 14..12=0 11..7=0 6..0=11
+th.addsl 31..27=0 imm2_thead rs2 rs1 14..12=1 rd 6..0=11
+th.fsurw 31..27=10 imm2_thead rs2 rs1 14..12=7 rd 6..0=11
+th.flrd 31..27=12 imm2_thead rs2 rs1 14..12=6 rd 6..0=11
+th.fsurd 31..27=14 imm2_thead rs2 rs1 14..12=7 rd 6..0=11
+th.flurd 31..27=14 imm2_thead rs2 rs1 14..12=6 rd 6..0=11
+th.flrw 31..27=8 imm2_thead rs2 rs1 14..12=6 rd 6..0=11
+th.fsrd 31..27=12 imm2_thead rs2 rs1 14..12=7 rd 6..0=11
+th.flurw 31..27=10 imm2_thead rs2 rs1 14..12=6 rd 6..0=11
+th.fsrw 31..27=8 imm2_thead rs2 rs1 14..12=7 rd 6..0=11
+th.mulah 31..27=5 26..25=0 rs2 rs1 14..12=1 rd 6..0=11
+th.muls 31..27=4 26..25=1 rs2 rs1 14..12=1 rd 6..0=11
+th.mulaw 31..27=4 26..25=2 rs2 rs1 14..12=1 rd 6..0=11
+th.mulsw 31..27=4 26..25=3 rs2 rs1 14..12=1 rd 6..0=11
+th.mulsh 31..27=5 26..25=1 rs2 rs1 14..12=1 rd 6..0=11
+th.mula 31..27=4 26..25=0 rs2 rs1 14..12=1 rd 6..0=11
+th.ldd 31..27=31 imm2_thead rd2_thead rs1 14..12=4 rd1_thead 6..0=11
+th.sdd 31..27=31 imm2_thead rd2_thead rs1 14..12=5 rd1_thead 6..0=11
+th.lwud 31..27=30 imm2_thead rd2_thead rs1 14..12=4 rd1_thead 6..0=11
+th.swd 31..27=28 imm2_thead rd2_thead rs1 14..12=5 rd1_thead 6..0=11
+th.lwd 31..27=28 imm2_thead rd2_thead rs1 14..12=4 rd1_thead 6..0=11
+th.vmaqa.vx 31..26=33 vm vs2 rs1 14..12=6 vd 6..0=11
+th.vmaqa.vv 31..26=32 vm vs2 vs1 14..12=6 vd 6..0=11
+th.vmaqau.vv 31..26=34 vm vs2 vs1 14..12=6 vd 6..0=11
+th.vmaqasu.vx 31..26=37 vm vs2 rs1 14..12=6 vd 6..0=11
+th.vmaqaus.vx 31..26=39 vm vs2 rs1 14..12=6 vd 6..0=11
+th.vmaqau.vx 31..26=35 vm vs2 rs1 14..12=6 vd 6..0=11
+th.vmaqasu.vv 31..26=36 vm vs2 vs1 14..12=6 vd 6..0=11
+th.fmv.hw.x 31..25=96 24..20=0 rs1 14..12=1 fd_thead 6..0=11
+th.fmv.x.hw 31..25=80 24..20=0 fs1_thead 14..12=1 rd 6..0=11
+th.tst 31..26=34 imm6 rs1 14..12=1 rd 6..0=11

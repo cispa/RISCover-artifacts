@@ -1,0 +1,6 @@
+instr_seq:
+- 0x200f
+dis: ''
+dis_opcodes:
+- cbo.inval
+flags: []

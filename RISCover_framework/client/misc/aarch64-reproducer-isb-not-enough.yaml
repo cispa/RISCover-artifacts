@@ -1,0 +1,93 @@
+# signum differs
+# si_addr differs
+# si_pc differs
+# si_code differs
+# x19 differs
+#
+# base: Carmel v8.2 (lab27)
+# signum:                       OK
+#    x19:       0x000000000000ffff -> 0x00000000003fffff
+# --------------------------------------------------
+# other: qemu-v8 (qemu-v8)
+# signum:                  SIGSEGV
+# si_addr:              0x800000b0
+# si_pc:                 0x5040008
+# si_code:                     0x1
+
+instr_seq:
+- 0x6dcbac50
+dis: 'ldp d16, d11, [x2, #0xb8]!'
+dis_opcodes:
+- c.sq
+regs:
+  gp:
+    x0: 0x7fff
+    x1: 0xffffffff80000000
+    x2: 0x7fffffff
+    x3: 0x3000003000
+    x4: 0x8000000000000000
+    x5: 0xffffffffffff8000
+    x6: 0x7fffffff
+    x7: 0x2a
+    x8: 0x7f
+    x9: 0x7fffffffffffffff
+    x10: 0x7fff
+    x11: 0x0
+    x12: 0xff
+    x13: 0x7fffffffffffffff
+    x14: 0x2a
+    x15: 0x539
+    x16: 0xffffffffffffffff
+    x17: 0x3000003000
+    x18: 0xff
+    x19: 0xffff
+    x20: 0xffffffff80000000
+    x21: 0xffffffff
+    x22: 0xff
+    x23: 0xffffffff80000000
+    x24: 0xffffffffffffff80
+    x25: 0xffff
+    x26: 0xffffffffffff8000
+    x27: 0xffff
+    x28: 0x8000000000000000
+    x29: 0xff
+    x30: 0xffffffffffffffff
+    sp: 0xffffffffffffff80
+  fp:
+    d0: 0xff7fffff
+    d1: 0x42280000
+    d2: 0x8000000000000001
+    d3: 0x8000000000000001
+    d4: 0x44a72000
+    d5: 0x7ff8000000000000
+    d6: 0xfff8000000000000
+    d7: 0xffc00000
+    d8: 0x4094e40000000000
+    d9: 0x3000003000
+    d10: 0x8000000000000
+    d11: 0xff7fffff
+    d12: 0x1
+    d13: 0xffc00000
+    d14: 0xff800000
+    d15: 0x80000000
+    d16: 0x8008000000000000
+    d17: 0x1
+    d18: 0x1
+    d19: 0xfff0000000000000
+    d20: 0x7f7fffff
+    d21: 0x8008000000000000
+    d22: 0x80800000
+    d23: 0x3000003000
+    d24: 0x1
+    d25: 0x80800000
+    d26: 0x8000000000000000
+    d27: 0x8000000000000
+    d28: 0xffc00000
+    d29: 0x4000000000000000
+    d30: 0x7fefffffffffffff
+    d31: 0x80400000
+  pstate: 0x0
+  fpsr: 0x0
+flags:
+- -DFLOATS
+arch: aarch64

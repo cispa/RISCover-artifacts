@@ -1,0 +1,7 @@
+instr_seq:
+- 0x00043003
+dis: "ld x0, 0(x8)"
+regs:
+  gp:
+    s0: 0xffff003000003000
+    # s0: 0xffff000000000000

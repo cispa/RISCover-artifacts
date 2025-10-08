@@ -1,0 +1,3 @@
+[submodule "pyutils/riscv/riscv_opcodes"]
+	path = pyutils/riscv/riscv_opcodes
+	url = git@git.attacking.systems:papers/riscv_difffuzz/riscv-opcodes.git

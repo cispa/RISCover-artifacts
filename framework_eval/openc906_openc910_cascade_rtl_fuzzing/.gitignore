@@ -1,0 +1,17 @@
+c910/cascade/build/
+c910/cascade/generated/
+c910/smart_run/work/
+c910/Xuantie-900-gcc-elf-newlib-x86_64-V2.0.3-20210806/
+c910/cascade/sw/
+c906/cascade/build/
+c906/cascade/generated/
+c906/smart_run/work/
+c906/cascade/sw/
+cascade-meta/*.log
+cascade-meta/transcript
+cascade-meta/tmp
+cascade-meta/figures
+cascade-meta/fuzzer/*.txt
+cascade-meta/fuzzer/long-ELFs
+**/__pycache__/
+**/.vscode/

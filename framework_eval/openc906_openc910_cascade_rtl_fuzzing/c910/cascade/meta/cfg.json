@@ -1,0 +1,17 @@
+{
+    "misaligned_data_supported": false,
+    "privlvs": "msu",
+    "mmu": "sv39",
+    "marchflags": "-mtune=c910 -march=rv64imafdcv -mabi=lp64d",
+    "bootaddr": "0x00100000",
+    "stopsigaddr": "0x10000",
+    "trapsigaddr": "0x10008",
+    "regdumpaddr": "0x10010",
+    "fpregdumpaddr": "0x10030",
+    "bootrom_elf": "",
+    "lead_cycles": 0,
+    "toplevel": "c910_big_soc",
+    "trace_top": "c910_big_soc",
+    "verilatorprefix": "c910",
+    "memorywordsize": 128
+}

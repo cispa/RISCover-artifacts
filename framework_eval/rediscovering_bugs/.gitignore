@@ -1,0 +1,6 @@
+table.tex
+results*.json
+!results_sequence_gen_eval.json
+!results_sequence_gen_eval_weighted.json
+out
+.auctex-auto/

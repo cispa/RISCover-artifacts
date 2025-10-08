@@ -1,0 +1,24 @@
+# signum differs
+# si_addr differs
+# si_pc differs
+# si_code differs
+#
+# base: C910 (lab46)
+# signum:                       OK
+# --------------------------------------------------
+# other: C906 (lab50)
+# signum:                  SIGSEGV
+# si_addr:      0x8000000000000000
+# si_pc:                 0xe100178
+# si_code:                     0x1
+
+instr_seq:
+- 0x5201f0a7
+dis: ''
+dis_opcodes:
+- vse1024.v
+regs:
+  gp:
+    gp: 0x8000000000000000
+flags:
+- "-DVECTOR"

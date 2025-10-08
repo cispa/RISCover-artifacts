@@ -1,0 +1,105 @@
+instr_seq:
+- 0x4b0b9f57
+dis: ''
+dis_opcodes:
+- vfncvt.rtz.x.f.w
+regs:
+  gp:
+    ra: 0x2a
+    sp: 0xffffffffffffffff
+    gp: 0x7fffffffffffffff
+    tp: 0xffffffffffffffff
+    t0: 0xffffffff80000000
+    t1: 0xffffffffffffff80
+    t2: 0xffffffffffffffff
+    s0: 0x0
+    s1: 0xffffffffffffffff
+    a0: 0x1
+    a1: 0x7fffffff
+    a2: 0x7f
+    a3: 0xffffffffffffff80
+    a4: 0x2a
+    a5: 0x2
+    a6: 0x7fffffffffffffff
+    a7: 0xffffffffffffffff
+    s2: 0xffffffffffff8000
+    s3: 0x7f
+    s4: 0xffff
+    s5: 0x7f
+    s6: 0xff
+    s7: 0xffff
+    s8: 0xffffffffffffff80
+    s9: 0xff
+    s10: 0xffffffffffffffff
+    s11: 0xffffffff
+    t3: 0x8000000000000000
+    t4: 0xffffffffffffffff
+    t5: 0xffff
+    t6: 0xffffffffffffffff
+  fp:
+    ft0: 0x10000000000000
+    ft1: 0x7fc00000
+    ft2: 0x3f800000
+    ft3: 0x7f800000
+    ft4: 0x7fefffffffffffff
+    ft5: 0x40000000
+    ft6: 0x4094e40000000000
+    ft7: 0x3f800000
+    fs0: 0xffefffffffffffff
+    fs1: 0x4094e40000000000
+    fa0: 0x7f800000
+    fa1: 0xfff0000000000000
+    fa2: 0x80000000
+    fa3: 0x3000003000
+    fa4: 0x1
+    fa5: 0x8000000000000
+    fa6: 0xff800000
+    fa7: 0x8000000000000
+    fs2: 0x80800000
+    fs3: 0xff7fffff
+    fs4: 0x3000003000
+    fs5: 0x3f800000
+    fs6: 0x7fefffffffffffff
+    fs7: 0x1
+    fs8: 0x8008000000000000
+    fs9: 0xffefffffffffffff
+    fs10: 0x3f800000
+    fs11: 0x7fc00000
+    ft8: 0x80800000
+    ft9: 0x7f800000
+    ft10: 0xffefffffffffffff
+    ft11: 0x44a72000
+  vec:
+    v0: 0xffff000000000000007f
+    v1: 0xff0000003000003000
+    v2: 0xffffffffffffffff00000000000000ff
+    v3: 0xffff0000000000000539
+    v4: 0xffffffffffffffffffffffffffffffff
+    v5: 0x1000000007fffffff
+    v6: 0xffffffff7fffffffffffffff
+    v7: 0x53900000000000000ff
+    v8: 0xffffffff000000000000ffff
+    v9: 0xffffffff800000000000000000000001
+    v10: 0x10000000000000001
+    v11: 0xffffffffffffffff80
+    v12: 0xffffffff0000000000000000
+    v13: 0x7f000000000000ffff
+    v14: 0xffffffff0000000000000539
+    v15: 0xffff000000000000007f
+    v16: 0xffffffffffff800000000000ffffffff
+    v17: 0x7fffffffffffffffffffffffffffffff
+    v18: 0x7fffffff000000000000002a
+    v19: 0xffffffffffffffffffff
+    v20: 0xffff0000000000000002
+    v21: 0x0
+    v22: 0xffffffffffffff80ffffffffffff8000
+    v23: 0xffffffffffffffffffffffff80000000
+    v24: 0x7fffffffffffffffffffffff
+    v25: 0x200000000000000ff
+    v26: 0x100000000ffffffff
+    v27: 0x7fffffffffffffff8000
+    v28: 0xffffffff0000000000000002
+    v29: 0xffff0000003000003000
+    v30: 0x8000000000000000ffffffffffff8000
+    v31: 0x200000000ffffffff
+  fcsr: 0x0

@@ -1,0 +1,255 @@
+# mem differs
+#
+# StarFive—VisionFive U74—0x15e (lab32), T-Head—XuanTie C908—0x3e (lab52)
+# signum:                       OK
+# mem_diffs:
+#   0x000000010000011f 0x0000000000000000 (8 bytes)
+# --------------------------------------------------------------------------------
+# StarFive—VisionFive U54—0x1f4 (lab48)
+# signum:                       OK
+# mem_diffs:
+#   0x000000010000011f 0xffffffffffffffff (8 bytes)
+
+input:
+  instr_seq:
+  - 0x1f202
+  dis_opcodes:
+  - 'sd      zero, 288(sp)
+
+    nop'
+  dis_capstone:
+  - c.sdsp zero, 0x120(sp)
+  - 'c.nop '
+  dis_mra:
+  - c.sdsp
+  regs:
+    gp:
+      ra: 0xffffffff80000000
+      sp: 0xffffffff
+      gp: 0xff
+      tp: 0xff
+      t0: 0x539
+      t1: 0xffffffff80000000
+      t2: 0x7f
+      s0: 0xffffffffffffff80
+      s1: 0x2a
+      a0: 0xffffffffffffff80
+      a1: 0xff
+      a2: 0xffffffffffffffff
+      a3: 0xff
+      a4: 0xffffffff
+      a5: 0x8000000000000000
+      a6: 0xffff
+      a7: 0x7fffffffffffffff
+      s2: 0x539
+      s3: 0x7f
+      s4: 0xffffffffffffff80
+      s5: 0xffffffff
+      s6: 0x0
+      s7: 0x7fff
+      s8: 0x7fffffffffffffff
+      s9: 0xffff
+      s10: 0x8000000000000000
+      s11: 0x0
+      t3: 0x0
+      t4: 0xffffffff
+      t5: 0x7fffffff
+      t6: 0xffff
+    fp:
+      ft0: 0xff7fffff
+      ft1: 0x7f800000
+      ft2: 0x1
+      ft3: 0x800000
+      ft4: 0x44a72000
+      ft5: 0x8000000000000000
+      ft6: 0x8008000000000000
+      ft7: 0x400000
+      fs0: 0x7fefffffffffffff
+      fs1: 0x80800000
+      fa0: 0x8008000000000000
+      fa1: 0x4000000000000000
+      fa2: 0x40000000
+      fa3: 0x4000000000000000
+      fa4: 0xff800000
+      fa5: 0x1
+      fa6: 0x1
+      fa7: 0x44a72000
+      fs2: 0x80400000
+      fs3: 0x80400000
+      fs4: 0x4045000000000000
+      fs5: 0x7ff8000000000000
+      fs6: 0x7ff0000000000000
+      fs7: 0x400000
+      fs8: 0x42280000
+      fs9: 0x400000
+      fs10: 0x80000001
+      fs11: 0x0
+      ft8: 0x8000000000000
+      ft9: 0x80800000
+      ft10: 0x80000000
+      ft11: 0x8000000000000
+results:
+- result:
+    signum: 0x0
+    si_addr: 0x0
+    si_pc: 0x0
+    si_code: 0x0
+    regs_after: {}
+    mem_diffs:
+    - start: 0x10000011f
+      n: 0x8
+      val: 0x0
+  clients:
+  - type: realclient
+    hostname: lab32
+    num_cpus: 0x2
+    n_core: 0x0
+    microarchitecture:
+      midr: 0x15e
+      model_name: VisionFive U74
+      num_cores: 0x2
+      num_sockets: 0x1
+      threads_per_core: 0x1
+      flags:
+      - zicntr
+      - zihpm
+      - rv64imafdc
+      - zicsr
+      - zifencei
+    tags: {}
+  - type: realclient
+    hostname: lab52
+    num_cpus: 0x1
+    n_core: 0x0
+    microarchitecture:
+      midr: 0x3e
+      model_name: XuanTie C908
+      num_cores: 0x1
+      num_sockets: 0x1
+      threads_per_core: 0x1
+      flags:
+      - rv64imafdc
+      - xthead
+      - v
+    tags: {}
+- result:
+    signum: 0x0
+    si_addr: 0x0
+    si_pc: 0x0
+    si_code: 0x0
+    regs_after: {}
+    mem_diffs:
+    - start: 0x10000011f
+      n: 0x8
+      val: 0xffffffffffffffff
+  clients:
+  - type: realclient
+    hostname: lab48
+    num_cpus: 0x4
+    n_core: 0x2
+    microarchitecture:
+      midr: 0x1f4
+      model_name: VisionFive U54
+      num_cores: 0x4
+      num_sockets: 0x1
+      threads_per_core: 0x1
+      flags:
+      - rv64imafdc
+    tags: {}
+generator:
+  type: RandomDiffFuzzGenerator
+  instruction_collection:
+    extensions:
+    - rv_a
+    - rv32_c
+    - rv64_zks
+    - rv32_zknd
+    - rv_q_zfh
+    - rv_zawrs
+    - rv_zbkx
+    - rv64_zba
+    - rv_zbb
+    - rv_zbs
+    - rv32_zkn
+    - rv64_m
+    - rv_zks
+    - rv_zba
+    - rv_c
+    - rv32_c_f
+    - rv64_zfh
+    - rv_d_zfh
+    - rv_zk
+    - rv_h
+    - rv64_h
+    - rv_c_d
+    - rv_zksh
+    - rv64_a
+    - rv_zbc
+    - rv64_zkne
+    - rv64_d
+    - rv_zknh
+    - rv_i
+    - rv_zkn
+    - rv_f
+    - rv_svinval
+    - rv32_zknh
+    - rv_zbkc
+    - rv64_zcb
+    - rv64_zkn
+    - rv_s
+    - rv_d
+    - rv_system
+    - rv_zbkb
+    - rv_zcmp
+    - rv_zifencei
+    - rv32_zkne
+    - rv32_zks
+    - rv32_i
+    - rv64_i
+    - rv_zcb
+    - rv_m
+    - rv32_zk
+    - rv32_zbs
+    - rv_zksed
+    - rv64_zknd
+    - rv64_zbb
+    - rv_zicbo
+    - rv64_zbkb
+    - rv_q
+    - rv_sdext
+    - rv64_zbs
+    - rv64_f
+    - rv64_q
+    - rv32_zbb
+    - rv64_zknh
+    - rv64_zk
+    - rv_zcmt
+    - rv_zfh
+    - rv64_c
+    - rv_zicsr
+    - rv32_zbkb
+    removed_instructions:
+    - scall
+    - csrrc
+    - ecall
+    - rdcycle
+    - rdtime
+    - csrrci
+    - rdinstret
+    - csrrwi
+    - csrrsi
+    - fscsr
+    - csrrw
+    - frflags
+    commit: 0f7d836c6c36ff570528cf5fe2b092933fa1b412
+    type: RiscvInstructionCollection
+    weights_file: pyutils/riscv/weighted_opcodes.json
+  seq_len: 0x5
+  num_regs: 0x5
+  seed: 0x0
+  weighted: false
+counter: 0x816bde
+arch: riscv64
+flags:
+- -DCHECK_MEM
+- -DFLOATS

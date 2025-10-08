@@ -1,0 +1,260 @@
+# si_code differs
+# si_addr differs
+# signum differs
+#
+# StarFive—VisionFive U74—0x15e (lab32), StarFive—VisionFive U54—0x1f4 (lab48)
+# signum:                  SIGSEGV
+# si_addr:      0xffffff8000010354
+# si_pc:               0x4de7e0008
+# si_code:                     0x1
+#     sp:       0x000000007fffffff -> 0x800000000000ffff
+# mem_diffs:
+# --------------------------------------------------------------------------------
+# T-Head—XuanTie C908—0x3e (lab52)
+# signum:                  SIGALRM
+# si_addr:                     0x0
+# si_pc:               0x4de7e0008
+# si_code:              0xfffffffe
+#     sp:       0x000000007fffffff -> 0x800000000000ffff
+# mem_diffs:
+
+input:
+  instr_seq:
+  - 0xa24133
+  - 0x35512107
+  dis_opcodes:
+  - xor     sp, tp, a0
+  - flw     ft2, 853(sp)
+  dis_capstone:
+  - xor sp, tp, a0
+  - flw ft2, 0x355(sp)
+  dis_mra:
+  - xor
+  - flw
+  regs:
+    gp:
+      ra: 0xffffffffffffffff
+      sp: 0x7fffffff
+      gp: 0xffffffffffff8000
+      tp: 0x8000000000000000
+      t0: 0x539
+      t1: 0xffffffff80000000
+      t2: 0xffffffff
+      s0: 0x7fffffffffffffff
+      s1: 0xffffffffffffffff
+      a0: 0xffff
+      a1: 0x7f
+      a2: 0x7fff
+      a3: 0x7fff
+      a4: 0xff
+      a5: 0xffffffff
+      a6: 0xff
+      a7: 0xffff
+      s2: 0x7f
+      s3: 0xffffffff
+      s4: 0x539
+      s5: 0x539
+      s6: 0x1
+      s7: 0x0
+      s8: 0x7f
+      s9: 0x7fff
+      s10: 0x7fffffffffffffff
+      s11: 0x2a
+      t3: 0xffffffffffffffff
+      t4: 0x2a
+      t5: 0xff
+      t6: 0xffffffffffffffff
+    fp:
+      ft0: 0x8008000000000000
+      ft1: 0x10000000000000
+      ft2: 0x80000001
+      ft3: 0x4094e40000000000
+      ft4: 0xff7fffff
+      ft5: 0x4094e40000000000
+      ft6: 0x4000000000000000
+      ft7: 0x800000
+      fs0: 0x7f800000
+      fs1: 0x7fefffffffffffff
+      fa0: 0x44a72000
+      fa1: 0x7f7fffff
+      fa2: 0x3ff0000000000000
+      fa3: 0x8000000000000
+      fa4: 0x80800000
+      fa5: 0x4045000000000000
+      fa6: 0xffc00000
+      fa7: 0x400000
+      fs2: 0x4045000000000000
+      fs3: 0x8010000000000000
+      fs4: 0x80000000
+      fs5: 0xff800000
+      fs6: 0x8010000000000000
+      fs7: 0x7fc00000
+      fs8: 0x8000000000000
+      fs9: 0x800000
+      fs10: 0x40000000
+      fs11: 0x4094e40000000000
+      ft8: 0x7f800000
+      ft9: 0x42280000
+      ft10: 0x8000000000000
+      ft11: 0xffefffffffffffff
+results:
+- result:
+    signum: 0xb
+    si_addr: 0xffffff8000010354
+    si_pc: 0x4de7e0008
+    si_code: 0x1
+    regs_after:
+      sp: 0x800000000000ffff
+    mem_diffs: []
+  clients:
+  - type: realclient
+    hostname: lab32
+    num_cpus: 0x2
+    n_core: 0x0
+    microarchitecture:
+      midr: 0x15e
+      model_name: VisionFive U74
+      num_cores: 0x2
+      num_sockets: 0x1
+      threads_per_core: 0x1
+      flags:
+      - zicntr
+      - zihpm
+      - rv64imafdc
+      - zicsr
+      - zifencei
+    tags: {}
+  - type: realclient
+    hostname: lab48
+    num_cpus: 0x4
+    n_core: 0x0
+    microarchitecture:
+      midr: 0x1f4
+      model_name: VisionFive U54
+      num_cores: 0x4
+      num_sockets: 0x1
+      threads_per_core: 0x1
+      flags:
+      - rv64imafdc
+    tags: {}
+- result:
+    signum: 0xe
+    si_addr: 0x0
+    si_pc: 0x4de7e0008
+    si_code: 0xfffffffe
+    regs_after:
+      sp: 0x800000000000ffff
+    mem_diffs: []
+  clients:
+  - type: realclient
+    hostname: lab52
+    num_cpus: 0x1
+    n_core: 0x0
+    microarchitecture:
+      midr: 0x3e
+      model_name: XuanTie C908
+      num_cores: 0x1
+      num_sockets: 0x1
+      threads_per_core: 0x1
+      flags:
+      - rv64imafdc
+      - xthead
+      - v
+    tags: {}
+generator:
+  type: RandomDiffFuzzGenerator
+  instruction_collection:
+    extensions:
+    - rv_a
+    - rv32_c
+    - rv64_zks
+    - rv32_zknd
+    - rv_q_zfh
+    - rv_zawrs
+    - rv_zbkx
+    - rv64_zba
+    - rv_zbb
+    - rv_zbs
+    - rv32_zkn
+    - rv64_m
+    - rv_zks
+    - rv_zba
+    - rv_c
+    - rv32_c_f
+    - rv64_zfh
+    - rv_d_zfh
+    - rv_zk
+    - rv_h
+    - rv64_h
+    - rv_c_d
+    - rv_zksh
+    - rv64_a
+    - rv_zbc
+    - rv64_zkne
+    - rv64_d
+    - rv_zknh
+    - rv_i
+    - rv_zkn
+    - rv_f
+    - rv_svinval
+    - rv32_zknh
+    - rv_zbkc
+    - rv64_zcb
+    - rv64_zkn
+    - rv_s
+    - rv_d
+    - rv_system
+    - rv_zbkb
+    - rv_zcmp
+    - rv_zifencei
+    - rv32_zkne
+    - rv32_zks
+    - rv32_i
+    - rv64_i
+    - rv_zcb
+    - rv_m
+    - rv32_zk
+    - rv32_zbs
+    - rv_zksed
+    - rv64_zknd
+    - rv64_zbb
+    - rv_zicbo
+    - rv64_zbkb
+    - rv_q
+    - rv_sdext
+    - rv64_zbs
+    - rv64_f
+    - rv64_q
+    - rv32_zbb
+    - rv64_zknh
+    - rv64_zk
+    - rv_zcmt
+    - rv_zfh
+    - rv64_c
+    - rv_zicsr
+    - rv32_zbkb
+    removed_instructions:
+    - scall
+    - csrrc
+    - ecall
+    - rdcycle
+    - rdtime
+    - csrrci
+    - rdinstret
+    - csrrwi
+    - csrrsi
+    - fscsr
+    - csrrw
+    - frflags
+    commit: 0f7d836c6c36ff570528cf5fe2b092933fa1b412
+    type: RiscvInstructionCollection
+    weights_file: pyutils/riscv/weighted_opcodes.json
+  seq_len: 0x5
+  num_regs: 0x5
+  seed: 0x0
+  weighted: false
+counter: 0x66efd3
+arch: riscv64
+flags:
+- -DCHECK_MEM
+- -DFLOATS
