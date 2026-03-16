@@ -117,8 +117,9 @@ clean:
 
 
 	
-run: ../smart_run/work/xuantie_core.vvp all
-	vvp -n -v ../smart_run/work/xuantie_core.vvp -lxt2-l -
+run: ../smart_run/work/obj_dir/Vtop all
+	cp inst.pat data.pat ../smart_run/work/
+	cd ../smart_run/work && obj_dir/Vtop
 
 dump:
 	${OBJDUMP} -d ${FILE}.elf | less

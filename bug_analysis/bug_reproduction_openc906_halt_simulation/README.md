@@ -15,16 +15,18 @@ Nix automatically makes that toolchain usable on (hopefully) every system.
 
 First, the core has to be compiled:
 ``` sh
-make -C smart_run compile
+make -C smart_run compile SIM=verilator
 ```
+This takes 5-20 minutes.
 
 Expected output:
 ```
 [THead-smart] Compiling smart now ...
-[THead-smart] SIM = iverilog
-[THead-smart] Compilation finished!
+[THead-smart] SIM = verilator
+...
+[THead-smart] Compilation finished
 ```
-This should produce a file `smart_run/work/xuantie_core.vvp`, the compiled core.
+This should produce a file `smart_run/work/obj_dir/Vtop`, the compiled core.
 
 Our analysis scripts live in `analysis`.
 Continue there.

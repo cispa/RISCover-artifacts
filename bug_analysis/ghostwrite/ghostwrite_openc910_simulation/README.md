@@ -13,7 +13,7 @@ Nix automatically makes that toolchain usable on (hopefully) every system.
 
 ## Core compilation
 
-First, the core has to be compiled. This time we use `verilator` for faster running of the test cases at the expense of compilation time:
+First, the core has to be compiled:
 ``` sh
 make -C smart_run compile SIM=verilator
 ```

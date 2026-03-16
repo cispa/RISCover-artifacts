@@ -29,8 +29,6 @@ CASE_LIST := \
       cache \
       hello_world \
 
-# TODO: try verilator
-
 ISA_THEAD_build:
 	@cp ./tests/cases/ISA/ISA_THEAD/* ./work
 	@find ./tests/lib/ -maxdepth 1 -type f -exec cp {} ./work/ \; 
